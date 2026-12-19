@@ -19,3 +19,5 @@ Based in Akola, Maharashtra, India.
 - Indie Hackers product live; Wellfound founder profile
 - Submitted to Tracxn and AlternativeTo
 - Open to feedback from wholesalers, retailers and fellow founders
+
+![SPEED](logo-speed-final.png)
