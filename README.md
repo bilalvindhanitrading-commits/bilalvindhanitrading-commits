@@ -1,16 +1,20 @@
-## Hi there 👋
+# Bilal Vindhani
 
-<!--
-**bilalvindhanitrading-commits/bilalvindhanitrading-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **SPEED** — a B2B platform being built for footwear wholesalers in India.
 
-Here are some ideas to get you started:
+Based in Akola, Maharashtra, India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About SPEED
+
+SPEED is being built to help footwear wholesalers in India manage and grow their wholesale business online.
+
+- **Stage:** Beta — pre-revenue, not yet incorporated
+- **Live demo:** https://speed-staging.onrender.com
+- **Instagram:** [@get.speedindia](https://www.instagram.com/get.speedindia)
+- **LinkedIn:** Bilal Vindhani
+- **Email:** bilalvindhanitrading@gmail.com
+
+## Currently
+
+- Building and testing SPEED with a focus on footwear wholesalers
+- Open to feedback from wholesalers, retailers and fellow founders
