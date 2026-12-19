@@ -11,7 +11,7 @@ SPEED is being built to help footwear wholesalers in India manage and grow their
 - **Stage:** Beta — pre-revenue, not yet incorporated
 - **Live demo:** https://speed-staging.onrender.com
 - **Instagram:** [@get.speedindia](https://www.instagram.com/get.speedindia)
-- **LinkedIn:** Bilal Vindhani
+- **LinkedIn:** [Bilal Vindhani](https://www.linkedin.com/in/bilal-vindhani-717b28454)
 - **Email:** bilalvindhanitrading@gmail.com
 
 ## Currently
