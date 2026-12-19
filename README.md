@@ -1,20 +1,21 @@
 # Bilal Vindhani
 
-Founder of **SPEED** — a B2B platform being built for footwear wholesalers in India.
+Footwear trader & founder of **SPEED** — a beta, pre-revenue AI Business OS for India's footwear wholesalers and retailers.
 
 Based in Akola, Maharashtra, India.
 
 ## About SPEED
 
-SPEED is being built to help footwear wholesalers in India manage and grow their wholesale business online.
-
-- **Stage:** Beta — pre-revenue, not yet incorporated
+- **Stage:** Beta — pre-revenue, not yet incorporated; no revenue or customer claims yet
 - **Live demo:** https://speed-staging.onrender.com
+- **Blog:** 9 articles
 - **Instagram:** [@get.speedindia](https://www.instagram.com/get.speedindia)
 - **LinkedIn:** [Bilal Vindhani](https://www.linkedin.com/in/bilal-vindhani-717b28454)
 - **Email:** bilalvindhanitrading@gmail.com
 
 ## Currently
 
-- Building and testing SPEED with a focus on footwear wholesalers
+- Upgrading the dashboard/admin A-to-Z in a CredFlow/Vyapar/Khatabook style: billing, size-colour inventory, parties ledger, payments/outstanding, GST reports, expenses, catalogue ordering, and offers/coupons in admin
+- Indie Hackers product live; Wellfound founder profile
+- Submitted to Tracxn and AlternativeTo
 - Open to feedback from wholesalers, retailers and fellow founders
